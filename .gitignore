@@ -1,0 +1,137 @@
+##############################
+# Ignore CMS / Plugin Modules
+##############################
+
+# Ignore everything under Modules/
+Modules/**
+/Modules/**
+
+# (Optional) Keep the directory itself tracked
+!Modules/.gitkeep
+
+##############################
+# .NET / C#
+##############################
+
+# Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Publish output
+publish/
+**/publish/
+
+# Rider / ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+##############################
+# NuGet
+##############################
+
+*.nupkg
+*.snupkg
+~/.nuget/packages/
+
+##############################
+# Logs & diagnostics
+##############################
+
+*.log
+*.tlog
+*.stackdump
+
+##############################
+# OS files
+##############################
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+##############################
+# Test artifacts
+##############################
+
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+##############################
+# ASP.NET Core
+##############################
+
+appsettings.*.json
+!appsettings.json
+
+secrets.json
+
+##############################
+# Docker
+##############################
+
+.docker/
+docker-data/
+containers/
+
+##############################
+# Certificates
+##############################
+
+*.pfx
+*.cer
+*.crt
+*.key
+
+##############################
+# Temporary files
+##############################
+
+*.tmp
+*.temp
+*.swp
+*.bak
+*.orig
+
+##############################
+# Frontend (Vue / Vite)
+##############################
+
+node_modules/
+dist/
+build/
+coverage/
+
+##############################
+# Publish profiles
+##############################
+
+Properties/PublishProfiles/*.pubxml
+Properties/PublishProfiles/*.pubxml.user
